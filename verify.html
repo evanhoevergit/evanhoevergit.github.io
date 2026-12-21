@@ -1,0 +1,4 @@
+<!doctype html>
+<html><body><pre id="out">loading</pre><script>
+fetch('.well-known/appspecific/com.tesla.3p.public-key.pem').then(async r => { document.getElementById('out').textContent = 'STATUS ' + r.status + '\n' + await r.text(); }).catch(e => { document.getElementById('out').textContent = 'ERROR ' + e; });
+</script></body></html>
